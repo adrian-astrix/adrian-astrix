@@ -1,6 +1,6 @@
 # adriansdk
 
-Desenvolvedor Full Stack — backend, frontend e APIs.
+Desenvolvedor — backend, frontend e APIs.
 
 ## Stack
 
