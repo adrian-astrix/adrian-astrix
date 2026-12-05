@@ -1,18 +1,18 @@
 # adriansdk
 
-Desenvolvedor Full Stack. Trabalho com backend, frontend e APIs, com foco em aplicações web escaláveis.
+Desenvolvedor Full Stack — backend, frontend e APIs.
 
 ## Stack
 
-**Backend**
-- Go
-- PHP
-- .NET
+### Backend
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-**Frontend**
-- TypeScript
-- Next.js
-- Vite
+### Frontend
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ## Contato
 
